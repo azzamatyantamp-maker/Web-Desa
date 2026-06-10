@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Statistik Kelurahan Sokanandi</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+
+KELURAHAN SOKANANDI
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Beranda</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="profil.html">Profil</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="sejarah.html">Sejarah</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="struktur.html">Struktur</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="statistik.html">Statistik</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="umkm.html">UMKM</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="galeri.html">Galeri</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="feedback.html">Feedback</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="kontak.html">Kontak</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- STATISTIK -->
+
+<section class="section-padding">
+
+<div class="container">
+
+<h1 class="section-title text-center mb-5"
+data-aos="fade-down">
+
+Statistik Penduduk
+
+</h1>
+
+<!-- KARTU STATISTIK -->
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="statistik-card"
+data-aos="zoom-in">
+
+<h1 class="counter"
+data-target="7413">
+
+0
+
+</h1>
+
+<p>Total Penduduk</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="statistik-card"
+data-aos="zoom-in"
+data-aos-delay="200">
+
+<h1 class="counter"
+data-target=" 3738">
+
+0
+
+</h1>
+
+<p>Laki-Laki</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="statistik-card"
+data-aos="zoom-in"
+data-aos-delay="400">
+
+<h1 class="counter"
+data-target="3675">
+
+0
+
+</h1>
+
+<p>Perempuan</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- DIAGRAM 1 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Jumlah Jenis Pekerjaan
+</h3>
+
+<canvas id="chartPekerjaan"></canvas>
+
+</div>
+
+<!-- DIAGRAM 2 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Jumlah Usia Penduduk
+</h3>
+
+<canvas id="chartUsia"></canvas>
+
+</div>
+
+<!-- DIAGRAM 3 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Jumlah Jenis Kelamin
+</h3>
+
+<canvas id="chartKelamin"></canvas>
+
+</div>
+
+<!-- DIAGRAM 4 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Jumlah Agama
+</h3>
+
+<canvas id="chartAgama"></canvas>
+
+</div>
+
+<!-- DIAGRAM 5 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Kelompok Umur Penduduk
+</h3>
+
+<canvas id="chartUmur"></canvas>
+
+</div>
+
+<!-- DIAGRAM 6 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Penduduk Berdasarkan Pendidikan
+</h3>
+
+<canvas id="chartPendidikan"></canvas>
+
+</div>
+
+<!-- DIAGRAM 7 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Data UMKM Bidang Produksi
+</h3>
+
+<canvas id="chartProduksi"></canvas>
+
+</div>
+
+<!-- DIAGRAM 8 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Data UMKM Bidang Perdagangan
+</h3>
+
+<canvas id="chartPerdagangan"></canvas>
+
+</div>
+
+<!-- DIAGRAM 9 -->
+
+<div class="mt-5">
+
+<h3 class="mb-3 text-center">
+Data UMKM Bidang Jasa
+</h3>
+
+<canvas id="chartJasa"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>
+© 2026 Website Profil Desa
+</p>
+
+</footer>
+
+<!-- SCRIPT -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="js/script.js"></script>
+
+<script>
+
+AOS.init({
+    duration:1200,
+    once:true
+});
+
+/* CHART PEKERJAAN */
+
+new Chart(document.getElementById('chartPekerjaan'), {
+    type: 'bar',
+    data: {
+        labels: ['Karyawan Swasta', 'Petani', 'POLRI', 'PNS', 'Perdagangan', 'Wirawisata', 'Pedagang', 'Rumah tangga', 'Pensiunan', 'Pelajar/Mahasiswa'],
+        datasets: [{
+            label: 'Jumlah',
+            data: [664, 528, 44, 236, 39, 468, 229, 1092, 231, 1094]
+        }]
+    }
+});
+
+/* CHART USIA */
+
+new Chart(document.getElementById('chartUsia'), {
+    type: 'pie',
+    data: {
+        labels: ['0-4', '5-9', '10-14', '15-19', '20-24', '25-29', '30-34', '35-39', '40-44', '45-49', '50-54', '55-59', '60-64', '65-69', '70-74', '>=75',],
+        datasets: [{
+            data: [348, 486, 540, 510, 455, 446, 523, 472, 521, 430, 440, 397, 352, 291, 161, 173]
+        }]
+    }
+});
+
+/* CHART KELAMIN */
+
+new Chart(document.getElementById('chartKelamin'), {
+    type: 'doughnut',
+    data: {
+        labels: ['Laki-Laki', 'Perempuan'],
+        datasets: [{
+            data: [3738, 3675]
+        }]
+    }
+});
+
+/* CHART AGAMA */
+
+new Chart(document.getElementById('chartAgama'), {
+    type: 'bar',
+    data: {
+        labels: ['Islam', 'Kristen', 'Katolik', 'Hindu', 'Budha', 'Konghucu'],
+        datasets: [{
+            label: 'Jumlah',
+            data: [6545, 109, 30, 0, 3, 0]
+        }]
+    }
+});
+
+/* CHART UMUR */
+
+new Chart(document.getElementById('chartUmur'), {
+    type: 'line',
+    data: {
+        labels: ['0-5', '6-12', '13-18', '19-40', '41-60', '60+'],
+        datasets: [{
+            label: 'Penduduk',
+            data: [348, 540, 510, 455, 430, 173]
+        }]
+    }
+});
+
+/* CHART PENDIDIKAN */
+
+new Chart(document.getElementById('chartPendidikan'), {
+    type: 'bar',
+    data: {
+        labels: ['Belum Sekolah', 'SD', 'SMP', 'SMA', 'D1/D2', 'D3', 'S1', 'S2', 'S3'],
+        datasets: [{
+            label: 'Jumlah',
+            data: [1260, 1664, 1099, 1524, 56, 154, 719, 69]
+        }]
+    }
+});
+
+/* CHART PRODUKSI */
+
+new Chart(document.getElementById('chartProduksi'), {
+    type: 'pie',
+    data: {
+        labels: ['Usaha Kue mocaf', 'bakery dan catering', 'kopi bubuk', 'sablon dan konveksi', 'snack rumahan'],
+        datasets: [{
+            data: [84, 20, 30, 84, 20]
+        }]
+    }
+});
+
+/* CHART PERDAGANGAN */
+
+new Chart(document.getElementById('chartPerdagangan'), {
+    type: 'bar',
+    data: {
+        labels: ['kuliner', 'sembako', 'jajanan', 'toko kecil', 'dan usaha dagang lainnya'],
+        datasets: [{
+            label: 'Jumlah',
+            data: [60, 70, 60, 70, 60]
+        }]
+    }
+});
+
+/* CHART JASA */
+
+new Chart(document.getElementById('chartJasa'), {
+    type: 'doughnut',
+    data: {
+        labels: ['Bengkel Las', 'Penjahit', 'Sopir', 'Dekorasi Preweding', 'Tukang kayu', 'Tukang Pijet'],
+        datasets: [{
+            data: [15, 20, 18, 15, 20, 18]
+        }]
+    }
+});
+
+</script>
+
+</body>
+</html>
